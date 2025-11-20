@@ -1,0 +1,29 @@
+// swift-tools-version: 6.2
+// The swift-tools-version declares the minimum version of Swift required to build this package.
+
+// swift-tools-version: 6.2
+
+import PackageDescription
+
+let package = Package(
+    name: "SJDToolbox",
+    platforms: [
+        .iOS(.v26),
+        .macOS(.v26)
+    ],
+    products: [
+        .library(
+            name: "SJDToolbox",
+            targets: ["SJDToolbox"]
+        ),
+    ],
+    targets: [
+        .target(
+            name: "SJDToolbox"
+        ),
+        .testTarget(
+            name: "SJDToolboxTests",
+            dependencies: ["SJDToolbox"]
+        ),
+    ]
+)
